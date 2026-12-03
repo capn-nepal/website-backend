@@ -1,3 +1,4 @@
 tests:
   default.yaml:
     - values/traefik.yaml
+    - tests/default.yaml
